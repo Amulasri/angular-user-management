@@ -1,0 +1,19 @@
+<div class = "table-contianer">
+    <table *ngIf = "users.length > 0">
+    <h2>User Deatils</h2>
+    <thead>
+        <tr>
+        <th>UserName</th>
+        <th>Email</th>
+    </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor = "let user of users">
+            <td>{{user.username}}</td>
+            <td>{{user.email}}</td>
+        </tr>
+    </tbody>
+</table>
+<p *ngIf = "users.length == 0">No users to display</p>
+
+</div>

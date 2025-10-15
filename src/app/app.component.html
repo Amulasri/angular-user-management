@@ -1,0 +1,17 @@
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * * * The content below * * * * * * * * * * * -->
+<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * -->
+<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<!-- * * * * * * * * * Delete the template below * * * * * * * * * -->
+<!-- * * * * * * * to get started with your project! * * * * * * * -->
+<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+
+<p> {{title}}</p>
+<!-- <img [src] = "image"> -->
+<button (click) = "clickMe()"></button>
+<h2>Two way databinding</h2>
+<input [(ngModel)] = "name">
+<p>you entered :{{name}}</p>
+<app-user-form (userDetails) = "onUserSubmit($event)" ></app-user-form>
+<app-user-table [users]="users"></app-user-table>
